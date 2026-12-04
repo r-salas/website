@@ -10,5 +10,5 @@ OPENROUTER_API_KEY = os.environ["OPENROUTER_API_KEY"]
 OPENROUTER_MODEL = "anthropic/claude-haiku-4.5"
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_LIVE_MODEL = "gemini-3.8-live"
+GEMINI_LIVE_MODEL = "gemini-4-live"
 GEMINI_LIVE_VOICE = "Puck"
