@@ -2,20 +2,23 @@
 
 [ruben.sls@outlook.com](mailto:ruben.sls@outlook.com) · [+34 617 69 19 08](tel:+34617691908) · [rubensalas.ai](https://rubensalas.ai) · [github.com/r-salas](https://github.com/r-salas) · Madrid
 
-Ingeniero de ML especializado en sistemas conversacionales y de voz con LLMs en producción. 9 años construyendo asistentes multicanal (voz, WhatsApp, web) a escala, desde Aura en Telefónica hasta liderar la arquitectura técnica de una plataforma SaaS desde cero, hoy con +50 clientes de pago y un 70% de conversaciones resueltas sin intervención humana.
+Arquitecto de IA especializado en LLMs, sistemas RAG y arquitecturas agénticas en producción. Cerca de 10 años llevando IA a producción, desde Aura en Telefónica hasta liderar la arquitectura técnica de una plataforma SaaS de IA conversacional construida desde cero. Actualmente en Allfunds, diseñando soluciones RAG sobre grandes volúmenes de documentación.
 
 ## Experiencia
 
-### **Technical Lead** · Canaia · 2024 - Actualidad
+### **Arquitecto IA** · Allfunds · 2027 - Actualidad
+
+Diseño y gobierno de soluciones de IA de nivel empresarial basadas en LLMs y arquitecturas agénticas, con foco en sistemas RAG sobre grandes volúmenes de documentación.
+
+### **Technical Lead** · Canaia · 2024 - 2027
 
 Startup de IA conversacional en fase inicial (SaaS omnicanal para pymes y proyectos a medida para grandes cuentas). Entré como uno de los 2 primeros ingenieros y asumí la arquitectura técnica del producto.
 
-- Diseñé y construí desde cero el motor de asistentes con LLMs, hoy en producción con más de 50 clientes de pago sobre teléfono, WhatsApp Business API, web y redes sociales, con un 70% de conversaciones resueltas sin escalado a agente humano.
-- Desarrollé los pipelines de voz (STT, LLM y TTS) sobre Deepgram, ElevenLabs y Twilio, optimizando coste y latencia con caché en tres capas, enrutado dinámico de modelos y failover multiproveedor.
-- Implementé function calling para que los asistentes ejecuten acciones reales: gestión de reservas con holds idempotentes, sincronización de calendarios e integraciones con sistemas de terceros.
+- Diseñé y construí desde cero el motor de asistentes con LLMs, en producción con más de 50 clientes de pago sobre teléfono, WhatsApp Business API, web y redes sociales, con un 70% de conversaciones resueltas sin escalado a agente humano.
+- Desarrollé los pipelines de voz (STT, LLM y TTS) sobre Deepgram, ElevenLabs y Twilio, optimizando coste y latencia con caché, enrutado dinámico de modelos y failover multiproveedor.
+- Implementé function calling para que los asistentes ejecuten acciones reales: gestión de reservas, sincronización de calendarios e integraciones con sistemas de terceros.
 - Lideré asistentes Text-to-SQL sobre esquemas de +20 tablas para un fabricante global de vehículos industriales, un grupo audiovisual líder y una agencia con cuentas del IBEX 35, con RBAC y guardrails de validación de consultas.
-- Construí un sistema de análisis automático de conversaciones con LLMs para control de calidad en producción, y entregué PoCs voice-to-voice nativas y copilotos para agentes de soporte.
-- Defino la arquitectura y el stack del equipo técnico (5 ingenieros), conduzco las entrevistas técnicas y actúo como interlocutor técnico con clientes finales.
+- Definí la arquitectura y el stack del equipo técnico (5 ingenieros), conduje las entrevistas técnicas y actué como interlocutor técnico con clientes finales.
 
 ### **Ingeniero de Machine Learning** · Teleperformance - MAIA (departamento de IA) · 2022 - 2024
 
@@ -24,7 +27,6 @@ Departamento de IA de Teleperformance España (equipo de 8) dedicado a asistente
 - Definí la arquitectura y el stack técnico de los asistentes del departamento, incluyendo estructura de microservicios y flujos de comunicación entre componentes, como referente técnico del equipo.
 - Desarrollé asistentes virtuales multicanal para grandes cuentas, incluido el mayor del departamento: el asistente de voz de un operador de telecomunicaciones con más de un millón de clientes, sobre Rasa.
 - Construí un pipeline para una multinacional de electrodomésticos: transcripción automática de llamadas, resumen generado con LLMs, métricas de servicio e integración directa con el CRM del cliente.
-- Adopción temprana de LLMs (2023): primeros prototipos del departamento con LLMs y function calling, anticipando la transición desde arquitecturas NLU clásicas (Rasa).
 
 ### **Ingeniero de Machine Learning** · Telefónica - Publicidad Programática · 2021 - 2022
 
@@ -32,8 +34,6 @@ Departamento de IA de Teleperformance España (equipo de 8) dedicado a asistente
 - Procesé y analicé conjuntos de +30M de registros con PySpark, e implementé dashboards de análisis de resultados de campaña usados por los equipos de negocio.
 
 ### **Ingeniero de Machine Learning** · Telefónica - Prototipos Digital Home (Aura) · 2017 - 2021
-
-Equipo de 7 personas en el desarrollo del asistente virtual de Telefónica (Aura).
 
 - Desarrollé prototipos de nuevas funcionalidades conversacionales para Aura durante su fase inicial, incluida su integración en televisión (Movistar Home).
 - Entrené modelos de NLP en PyTorch (transformers/BERT y embeddings) para clasificación de textos y reconocimiento de intents, e implementé y desplegué APIs REST en AWS.
