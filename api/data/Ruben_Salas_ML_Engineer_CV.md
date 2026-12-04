@@ -1,6 +1,6 @@
 # Rubén Salas Alcornada
 
-[ruben.sls@outlook.com](mailto:ruben.sls@outlook.com) · [+34 617 69 19 08](tel:+34617691908) · [rubensalas.ai](https://rubensalas.ai) · [github.com/r-salas](https://github.com/r-salas) · Madrid
+[ruben.sls@outlook.com](mailto:ruben.sls@outlook.com) · [+34 617 69 19 08](tel:+34617691908) · [rubensalas.ai](https://rubensalas.ai) · [github.com/r-salas](https://github.com/r-salas) · [linkedin.com/in/r-salas](https://www.linkedin.com/in/r-salas/) · Madrid
 
 Arquitecto de IA especializado en LLMs, sistemas RAG y arquitecturas agénticas en producción. Cerca de 10 años llevando IA a producción, desde Aura en Telefónica hasta liderar la arquitectura técnica de una plataforma SaaS de IA conversacional construida desde cero. Actualmente en Allfunds, diseñando soluciones RAG sobre grandes volúmenes de documentación.
 
